@@ -1,18 +1,18 @@
 {
-  "tag_name": "v1.18",
-  "name": "Changsha Mahjong v1.18",
+  "tag_name": "v1.19",
+  "name": "Changsha Mahjong v1.19",
   "draft": false,
   "prerelease": false,
-  "body": "What's New in v1.18:\n- Auto-Update on Launch (Android & Windows): automatically downloads and installs future updates on startup.\n- Upgraded Lv 10 Grandmaster AI (1299 Elo, strictly monotonic Lv 1-10): Suphx Oracle DealInNet + OpponentHandModel ensemble, Early Quan Qiu Ren (2->3 meld swap-Chi), general Ron-vs-Zimo EV, and Smart Kai Gang / Rob-Kong safety.",
+  "body": "What's New in v1.19:\n- Oracle Predicted Point Loss shown in AI Hint, Move Comparison, Blunder Toast, and Blunder Review.\n- Drawn tile starts selected; any selected tile smoothly scales +25% with fluid animation (no instant jump).\n- Tapping an already-selected tile deselects it by default (toggle 'Tap Selected Tile to Discard' in Settings).\n- Unified 'Game Speed' scales AI turns, tile animations, banners, and win screens.\n- All settings now persist across sessions on both Android and Windows.\n- Scrollable Changsha Rules & Settings dialogs with always-visible close/dismiss buttons.\n- Cleaner direct Chi/Peng/Hu action pills (no redundant header + 'Tap to Call').",
   "assets": [
     {
       "name": "ChangshaMahjong-debug.apk",
-      "size": 16566895,
+      "size": 16562121,
       "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-debug.apk"
     },
     {
       "name": "ChangshaMahjong-win64.jar",
-      "size": 75792119,
+      "size": 75819306,
       "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-win64.jar"
     }
   ]
