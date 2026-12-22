@@ -1,0 +1,19 @@
+{
+  "tag_name": "v1.18",
+  "name": "Changsha Mahjong v1.18",
+  "draft": false,
+  "prerelease": false,
+  "body": "What's New in v1.18:\n- Auto-Update on Launch (Android & Windows): automatically downloads and installs future updates on startup.\n- Upgraded Lv 10 Grandmaster AI (1299 Elo, strictly monotonic Lv 1-10): Suphx Oracle DealInNet + OpponentHandModel ensemble, Early Quan Qiu Ren (2->3 meld swap-Chi), general Ron-vs-Zimo EV, and Smart Kai Gang / Rob-Kong safety.",
+  "assets": [
+    {
+      "name": "ChangshaMahjong-debug.apk",
+      "size": 16566895,
+      "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-debug.apk"
+    },
+    {
+      "name": "ChangshaMahjong-win64.jar",
+      "size": 75792119,
+      "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-win64.jar"
+    }
+  ]
+}
