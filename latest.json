@@ -1,9 +1,9 @@
 {
-  "tag_name": "v1.20",
-  "name": "Changsha Mahjong v1.20",
+  "tag_name": "v1.21",
+  "name": "Changsha Mahjong v1.21",
   "draft": false,
   "prerelease": false,
-  "body": "What's New in v1.20:\n- Fixed Kàn Niǎo & Instant-Win dice indexing: 1/5/9 = self, 2/6 = right, 3/7 = across, 4/8 = left, anchored on the winner (or on the Fàng Pào discarder when 2+ players Hú on one discard).\n- Fixed Quán Qiú Rén bug: after Chī/Pèng down to a pair, you must discard instead of being offered an invalid Zì Mō.\n- Fixed Bǔ Zhāng & Kāi Gàng AI Hint / Blunder Mode EV: computes real post-kong Xiàngtīng, live outs, draw odds, 2-5-8 pair status, and rob-kong risk on the same scale as discards, with clear trade-off explanations.\n- Instant-Win reveals now stay up until you tap to continue, and AI players track revealed starting-hand tiles for live wall counts and opponent danger.\n- Cleaner End-of-Round screen: unified outcome header, top-right round score delta badge, and simplified Kàn Niǎo bird cards.",
+  "body": "What's New in v1.21:\n- Fixed post-meld Bǔ Zhāng blocking Zì Mō on replacement draw, and aligned AI Dì Hú meld check.\n- Fixed InstantWinSplash overlap with turn-0 action overlays, accidental rack taps while splash is open, and added scrolling for multi-player Instant Wins.\n- Fixed Kàn Niǎo 1-bird header and split-seat multiplier badge in Round Result.\n- Synced difficulty preset chips with per-seat levels, refreshed AI Hint cache after Bǔ Zhāng, and hardened auto-updater truncated-download checks + desktop cleanup.\n- AI & Hint Audit Fixes: fixed Qǐ Shǒu Hú known-held tile accounting so Oracle DealInNet/Kabe/QQR never mark known-held tiles as 0% safe; prevented false 'Beats Lv 10' verdicts; added clear 3× Zì Mō pass explanations; fixed Seabed Dead-Tenpai draw; wired real post-call danger into Early QQR, uncompressed opponent Big Win base points for Róng-vs-Zì Mō EV, and Qiǎng Gàng Hú safety check for Kāi Gàng.",
   "assets": [
     {
       "name": "ChangshaMahjong-debug.apk",
@@ -12,7 +12,7 @@
     },
     {
       "name": "ChangshaMahjong-win64.jar",
-      "size": 75822965,
+      "size": 75829375,
       "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-win64.jar"
     }
   ]
