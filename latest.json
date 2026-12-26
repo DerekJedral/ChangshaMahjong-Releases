@@ -1,18 +1,18 @@
 {
-  "tag_name": "v1.24",
-  "name": "Changsha Mahjong v1.24",
+  "tag_name": "v1.25",
+  "name": "Changsha Mahjong v1.25",
   "draft": false,
   "prerelease": false,
-  "body": "What's New in v1.24:\n- North AI (across) Kàn Niǎo tiles stay upright (0°) so you can read them naturally just like played tiles.\n- Fixed 3D flip axis for East & West AI Kàn Niǎo tiles by separating seat rotationZ from tile-local rotationY so every tile flips cleanly around its own long edge.",
+  "body": "What's New in v1.25:\n- New Avatar Table UI Overhaul (toggle in Settings): doodle character avatars (Fish, Businessman, Alien, Cat) with 11 expressive 3-frame cartoon animation states (idle, Chī, Pèng, Hú, Fàng Pào, all 5 Kàn Niǎo bird reactions, and Instant Win / Dà Hú).\n- Expanded top opponent cards with avatar, top-right AI level, bottom-left wind & name, and bottom-right points (tile count removed), plus your avatar at bottom-right.\n- All players' melds now render directly on the felt table, with animated caller avatars popping above Chī/Pèng banners.",
   "assets": [
     {
       "name": "ChangshaMahjong-debug.apk",
-      "size": 16594893,
+      "size": 16644041,
       "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-debug.apk"
     },
     {
       "name": "ChangshaMahjong-win64.jar",
-      "size": 75870678,
+      "size": 75964303,
       "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-win64.jar"
     }
   ]
