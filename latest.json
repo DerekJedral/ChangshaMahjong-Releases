@@ -1,9 +1,9 @@
 {
-  "tag_name": "v1.30",
-  "name": "Changsha Mahjong v1.30",
+  "tag_name": "v1.31",
+  "name": "Changsha Mahjong v1.31",
   "draft": false,
   "prerelease": false,
-  "body": "What's New in v1.30:\n- Avatar Table UI is now enabled by default! Pick your character (Fish, Businessman, Alien, or Cat) in Settings and the rest of the table rotates around you accordingly.\n- Made Chī and Pèng animations 40% longer (both sprite pacing and call banner hold time) so you can enjoy the full 9-frame reactions.\n- Removed the 东/北/南/西 wind badge circles from player and opponent cards for a cleaner look.",
+  "body": "What's New in v1.31:\n- Unified player names at the model level (PlayerState.name) from the active character seating so the More Details dialog, win summary messages, Kàn Niǎo bird labels, scoreboard, and Settings per-seat sliders all show each character's actual name instead of East/North/West AI.",
   "assets": [
     {
       "name": "ChangshaMahjong-debug.apk",
@@ -12,7 +12,7 @@
     },
     {
       "name": "ChangshaMahjong-win64.jar",
-      "size": 79268387,
+      "size": 79269710,
       "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-win64.jar"
     }
   ]
