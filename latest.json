@@ -1,9 +1,9 @@
 {
-  "tag_name": "v1.29",
-  "name": "Changsha Mahjong v1.29",
+  "tag_name": "v1.30",
+  "name": "Changsha Mahjong v1.30",
   "draft": false,
   "prerelease": false,
-  "body": "What's New in v1.29:\n- Upgraded all 4 doodle character sprite sheets (Fish, Businessman, Alien, Cat) to crisp HD 9-frame animations across all 11 reactive game states.\n- Switched avatar loading to per-row region decoding with LRU caching so HD 9-frame strips render razor-sharp with low memory usage on Android and Desktop.\n- Doubled the win-animation hold time before Kàn Niǎo flips so you can enjoy the Hú / Fàng Pào reactions first.\n- Updated Kàn Niǎo miss reactions: missed payers show mild relief while a winner with 0 bird hits shows mild anger/disappointment.",
+  "body": "What's New in v1.30:\n- Avatar Table UI is now enabled by default! Pick your character (Fish, Businessman, Alien, or Cat) in Settings and the rest of the table rotates around you accordingly.\n- Made Chī and Pèng animations 40% longer (both sprite pacing and call banner hold time) so you can enjoy the full 9-frame reactions.\n- Removed the 东/北/南/西 wind badge circles from player and opponent cards for a cleaner look.",
   "assets": [
     {
       "name": "ChangshaMahjong-debug.apk",
@@ -12,7 +12,7 @@
     },
     {
       "name": "ChangshaMahjong-win64.jar",
-      "size": 79272122,
+      "size": 79268387,
       "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-win64.jar"
     }
   ]
