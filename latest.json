@@ -1,9 +1,9 @@
 {
-  "tag_name": "v1.31",
-  "name": "Changsha Mahjong v1.31",
+  "tag_name": "v1.32",
+  "name": "Changsha Mahjong v1.32",
   "draft": false,
   "prerelease": false,
-  "body": "What's New in v1.31:\n- Unified player names at the model level (PlayerState.name) from the active character seating so the More Details dialog, win summary messages, Kàn Niǎo bird labels, scoreboard, and Settings per-seat sliders all show each character's actual name instead of East/North/West AI.",
+  "body": "What's New in v1.32:\n- Clean Lv 8–10 Grandmaster AI tune-up (informed by our multi-architecture AI research audit):\n  • Always takes guaranteed Róng Hú (disabled speculative Zì Mō pass) and avoids speculative early 2→3 meld swap-Chī to keep maximum winning speed.\n  • Fixed Bǔ Zhāng (-0.86 pts/ev leak): Lv 8+ now only declares Bǔ Zhāng when genuinely +EV instead of giving up flexibility or risking Qiǎng Gàng Hú.\n  • Fixed Seabed (-2.15 pts/ev leak): Lv 8+ & AI Hint now require 3+ live winning outs before drawing Hǎi Dǐ and risking 7-pt Hǎi Dǐ Pào.",
   "assets": [
     {
       "name": "ChangshaMahjong-debug.apk",
@@ -12,7 +12,7 @@
     },
     {
       "name": "ChangshaMahjong-win64.jar",
-      "size": 79269710,
+      "size": 79270682,
       "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-win64.jar"
     }
   ]
