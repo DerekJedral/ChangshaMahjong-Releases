@@ -1,18 +1,18 @@
 {
-  "tag_name": "v1.32",
-  "name": "Changsha Mahjong v1.32",
+  "tag_name": "v1.33",
+  "name": "Changsha Mahjong v1.33",
   "draft": false,
   "prerelease": false,
-  "body": "What's New in v1.32:\n- Clean Lv 8–10 Grandmaster AI tune-up (informed by our multi-architecture AI research audit):\n  • Always takes guaranteed Róng Hú (disabled speculative Zì Mō pass) and avoids speculative early 2→3 meld swap-Chī to keep maximum winning speed.\n  • Fixed Bǔ Zhāng (-0.86 pts/ev leak): Lv 8+ now only declares Bǔ Zhāng when genuinely +EV instead of giving up flexibility or risking Qiǎng Gàng Hú.\n  • Fixed Seabed (-2.15 pts/ev leak): Lv 8+ & AI Hint now require 3+ live winning outs before drawing Hǎi Dǐ and risking 7-pt Hǎi Dǐ Pào.",
+  "body": "What's New in v1.33:\n- Updated all 4 doodle character sprite sheets (Fish, Businessman, Alien, Cat) to bust-only, ledge-anchored HD 9-frame animations so 100% of every animation gag is visible above the card ledge.\n- Removed code-side zoom/crop hacks and bottom-anchored DoodleAvatar cleanly at 1:1 across opponent cards, player corner, Round Result perched avatars, Chī/Pèng banners, and Instant Win splashes.\n- Includes all v1.32 Lv 8–10 Grandmaster AI improvements.",
   "assets": [
     {
       "name": "ChangshaMahjong-debug.apk",
-      "size": 19917893,
+      "size": 19940542,
       "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-debug.apk"
     },
     {
       "name": "ChangshaMahjong-win64.jar",
-      "size": 79270682,
+      "size": 79283163,
       "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-win64.jar"
     }
   ]
