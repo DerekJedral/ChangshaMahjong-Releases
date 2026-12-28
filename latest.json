@@ -1,18 +1,18 @@
 {
-  "tag_name": "v1.27",
-  "name": "Changsha Mahjong v1.27",
+  "tag_name": "v1.28",
+  "name": "Changsha Mahjong v1.28",
   "draft": false,
   "prerelease": false,
-  "body": "What's New in v1.27:\n- Zoomed upper-half framing on all doodle avatars so characters fill their cards boldly, with your bottom-right avatar noticeably larger than opponents.\n- Translucent grey full-width name & score bar overlaid directly over each avatar so the character shows through behind the text.\n- Character names (Businessman, Alien, Cat, You) replace East/West/North across the table, cards, banners, and results.\n- Compact Round End card with Winner(s) perched on top-left and Loser(s) perched on top-right outside the card, and Kàn Niǎo tiles + Next Round / More Details buttons floating cleanly below the card.",
+  "body": "What's New in v1.28:\n- Upscaled and resharpened all 4 character sprite sheets to 4x HD (1116x4096) for crisp, non-blurry marker outlines at phone DPI.\n- Perched Winner/Loser avatars now sit flush on the result card's top ledge with unclipped sides/top so animated birds and arms never get cut off.\n- Streamlined Round End card: shows winner's character name (e.g. ALIEN HÚ!), top-right round delta pill, full-width final winning hand (melds + hand + winning tile), clean Kàn Niǎo pill, fixed opponent Hit (+1x) vs Miss labels, and longer suspenseful beats before Kàn Niǎo flips.\n- Fixed Last Played / meld spacing and opponent card label fit so Businessman displays without truncation.",
   "assets": [
     {
       "name": "ChangshaMahjong-debug.apk",
-      "size": 17626558,
+      "size": 25173988,
       "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-debug.apk"
     },
     {
       "name": "ChangshaMahjong-win64.jar",
-      "size": 77015624,
+      "size": 84524468,
       "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-win64.jar"
     }
   ]
