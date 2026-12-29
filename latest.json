@@ -1,18 +1,18 @@
 {
-  "tag_name": "v1.33",
-  "name": "Changsha Mahjong v1.33",
+  "tag_name": "v1.34",
+  "name": "Changsha Mahjong v1.34",
   "draft": false,
   "prerelease": false,
-  "body": "What's New in v1.33:\n- Updated all 4 doodle character sprite sheets (Fish, Businessman, Alien, Cat) to bust-only, ledge-anchored HD 9-frame animations so 100% of every animation gag is visible above the card ledge.\n- Removed code-side zoom/crop hacks and bottom-anchored DoodleAvatar cleanly at 1:1 across opponent cards, player corner, Round Result perched avatars, Chī/Pèng banners, and Instant Win splashes.\n- Includes all v1.32 Lv 8–10 Grandmaster AI improvements.",
+  "body": "What's New in v1.34:\n- Compacted the Chī / Pèng / Hú / Kong decision card so it wraps tightly around its options and leaves opponent discards and melds clearly visible.\n- Windows / Desktop: decision card smoothly fades to 90% transparent on mouse-out and returns to 100% opaque on mouse-in.\n- Android: tapping outside the decision card toggles the 90% transparent fade; first tap back inside regains full opacity without triggering any button, and actions only fire when fully opaque.",
   "assets": [
     {
       "name": "ChangshaMahjong-debug.apk",
-      "size": 19940542,
+      "size": 19940538,
       "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-debug.apk"
     },
     {
       "name": "ChangshaMahjong-win64.jar",
-      "size": 79283163,
+      "size": 79289566,
       "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-win64.jar"
     }
   ]
