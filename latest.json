@@ -1,9 +1,9 @@
 {
-  "tag_name": "v1.41",
-  "name": "Changsha Mahjong v1.41",
+  "tag_name": "v1.42",
+  "name": "Changsha Mahjong v1.42",
   "draft": false,
   "prerelease": false,
-  "body": "What's New in v1.41:\n- Player open melds on the table now stack vertically along the bottom-left edge so they never overlap or block played discard tiles.\n- Compact hand rack now fits all tiles onto a single centered row whenever they fit comfortably (no more 2-row split when holding only 2-7 tiles).\n- Exaggerated round-result score badge scaling by ~50% so huge wins look hilariously massive.\n- Added exponential winner sprite scaling based on points won (barely noticeable at +6, crisp max around +30, and towering across the top half of the screen on mega wins like +189!).",
+  "body": "What's New in v1.42:\n- Capped single-row hand layout on narrow screens at max 7 tiles per line (hands of 8+ tiles always wrap cleanly onto 2 rows).",
   "assets": [
     {
       "name": "ChangshaMahjong-debug.apk",
@@ -12,7 +12,7 @@
     },
     {
       "name": "ChangshaMahjong-win64.jar",
-      "size": 79397707,
+      "size": 79397924,
       "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-win64.jar"
     }
   ]
