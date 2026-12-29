@@ -1,18 +1,18 @@
 {
-  "tag_name": "v1.39",
-  "name": "Changsha Mahjong v1.39",
+  "tag_name": "v1.40",
+  "name": "Changsha Mahjong v1.40",
   "draft": false,
   "prerelease": false,
-  "body": "What's New in v1.39:\n- Complete English & Simplified Chinese localization across Android and Windows Desktop (table HUD, avatars, claims, results, Kan Niao, settings, rules guide, AI coach, blunder alerts, and auto-updater).\n- Removed all mixed Chinese + Pinyin/English labels across the entire app so every string is strictly one language.\n- Added a bilingual EN / 中 language toggle on the main screen & lobby plus a Language / 语言 switcher at the top of Settings, persisted across launches.",
+  "body": "What's New in v1.40:\n- Complete strings.xml localization with compile-time Gradle enforcement (`validateAndGenerateStrings`): every user-visible string across Android, Desktop, Engine, Opponent Hand Model, and AI Strategy Coach / Hint Details is sourced from `values/strings.xml` and `values-zh-rCN/strings.xml`, failing compilation if any translation is missing, mismatched, or hardcoded.\n- Result delta badge now scales smoothly by actual point magnitude (e.g. Da Hu base 7+, 14, +28 already scale dramatically larger than Xiao Hu 2x) with elastic boom and rotational wiggle.\n- Language toggle kept in Settings and Setup (Lobby) only — removed from the game board beside AI Hint.",
   "assets": [
     {
       "name": "ChangshaMahjong-debug.apk",
-      "size": 19989694,
+      "size": 20222114,
       "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-debug.apk"
     },
     {
       "name": "ChangshaMahjong-win64.jar",
-      "size": 79365424,
+      "size": 79388929,
       "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-win64.jar"
     }
   ]
