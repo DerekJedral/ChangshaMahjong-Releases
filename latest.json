@@ -1,18 +1,18 @@
 {
-  "tag_name": "v1.36",
-  "name": "Changsha Mahjong v1.36",
+  "tag_name": "v1.37",
+  "name": "Changsha Mahjong v1.37",
   "draft": false,
   "prerelease": false,
-  "body": "What's New in v1.36:\n- Fixed a bug where hovering back onto the decision card on Windows (or tapping back in on Android) left buttons unclickable.\n- On Windows, the decision card now always starts 100% opaque and only fades after the mouse enters and then leaves.\n- Raised faded opacity from 10% to 15%.",
+  "body": "What's New in v1.37:\n- The round score badge on the results screen now starts with the pre-bird base score (no spoilers!) and updates live as each Kàn Niǎo bird flips.\n- Every time the score magnitude increases on a bird hit, the badge permanently steps up in size and booms in elastically (120% -> 95% -> 102% -> 100%) with a shaky clockwise/counterclockwise wiggle.",
   "assets": [
     {
       "name": "ChangshaMahjong-debug.apk",
-      "size": 19940542,
+      "size": 19956926,
       "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-debug.apk"
     },
     {
       "name": "ChangshaMahjong-win64.jar",
-      "size": 79294835,
+      "size": 79306212,
       "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-win64.jar"
     }
   ]
