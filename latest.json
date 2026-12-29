@@ -1,18 +1,18 @@
 {
-  "tag_name": "v1.38",
-  "name": "Changsha Mahjong v1.38",
+  "tag_name": "v1.39",
+  "name": "Changsha Mahjong v1.39",
   "draft": false,
   "prerelease": false,
-  "body": "What's New in v1.38:\n- Removed confusing Chinese prefixes (放炮/胡/自摸) from the Round End headline so winner labels read cleanly (e.g. FISH HÚ!, ALIEN HÚ!, YOU HÚ!).\n- Excluded earlier starting-hand Instant Win transfers from the Hu result card delta badge so unrelated wins cleanly show ±0 pts.\n- Moved the Chī / Pèng / Hú / Kong decision dialog back to the center of the table and scaled it up comfortably with 42×58dp tiles while keeping the 15% hover/tap-outside fade.",
+  "body": "What's New in v1.39:\n- Complete English & Simplified Chinese localization across Android and Windows Desktop (table HUD, avatars, claims, results, Kan Niao, settings, rules guide, AI coach, blunder alerts, and auto-updater).\n- Removed all mixed Chinese + Pinyin/English labels across the entire app so every string is strictly one language.\n- Added a bilingual EN / 中 language toggle on the main screen & lobby plus a Language / 语言 switcher at the top of Settings, persisted across launches.",
   "assets": [
     {
       "name": "ChangshaMahjong-debug.apk",
-      "size": 19956926,
+      "size": 19989694,
       "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-debug.apk"
     },
     {
       "name": "ChangshaMahjong-win64.jar",
-      "size": 79305966,
+      "size": 79365424,
       "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-win64.jar"
     }
   ]
