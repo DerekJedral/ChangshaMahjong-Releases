@@ -1,9 +1,9 @@
 {
-  "tag_name": "v1.42",
-  "name": "Changsha Mahjong v1.42",
+  "tag_name": "v1.43",
+  "name": "Changsha Mahjong v1.43",
   "draft": false,
   "prerelease": false,
-  "body": "What's New in v1.42:\n- Capped single-row hand layout on narrow screens at max 7 tiles per line (hands of 8+ tiles always wrap cleanly onto 2 rows).",
+  "body": "What's New in v1.43:\n- Eliminated felt-board resize jitter when selecting/deselecting tiles by reserving selected-tile height on hand rows.\n- Locked the bottom turn/discard bar into a fixed 44dp slot so turn transitions never shift the board.\n- Removed the Tenpai Hint Strip from the table and its settings toggle.\n- Added single-row hand hysteresis on narrow screens: switches to 1 row at 6 tiles and stays on 1 row through 7 tiles so drawing 7↔8 never bounces between 1 and 2 rows.",
   "assets": [
     {
       "name": "ChangshaMahjong-debug.apk",
@@ -12,7 +12,7 @@
     },
     {
       "name": "ChangshaMahjong-win64.jar",
-      "size": 79397924,
+      "size": 79399285,
       "browser_download_url": "https://raw.githubusercontent.com/DerekJedral/ChangshaMahjong-Releases/main/releases/ChangshaMahjong-win64.jar"
     }
   ]
